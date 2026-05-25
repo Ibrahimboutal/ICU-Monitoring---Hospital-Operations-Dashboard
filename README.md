@@ -2,6 +2,8 @@
 
 A real-time hospital operations dashboard built with Python, Streamlit, Plotly, and SQLite.
 
+[Open the live Streamlit app](http://localhost:8501)
+
 ## Features
 
 - ICU occupancy by unit and bed state
